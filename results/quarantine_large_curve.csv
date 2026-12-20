@@ -1,0 +1,85 @@
+Strategy,Step,AverageInfected
+No Quarantine,0,100.0000
+No Quarantine,1,255.9500
+No Quarantine,2,19776.1600
+No Quarantine,3,140514.8800
+No Quarantine,4,357106.3200
+No Quarantine,5,526497.9100
+No Quarantine,6,649940.7800
+No Quarantine,7,739884.0400
+No Quarantine,8,805878.9100
+No Quarantine,9,854673.6300
+No Quarantine,10,890891.2300
+No Quarantine,11,917925.4500
+No Quarantine,12,938142.5000
+No Quarantine,13,953288.7300
+No Quarantine,14,964650.2900
+No Quarantine,15,973225.2100
+No Quarantine,16,979688.5100
+No Quarantine,17,984581.0300
+No Quarantine,18,988281.6800
+No Quarantine,19,991075.7800
+No Quarantine,20,993199.5300
+Random,0,100.0000
+Random,1,253.2700
+Random,2,19366.6900
+Random,3,137631.3900
+Random,4,350329.1400
+Random,5,516964.2100
+Random,6,638495.5500
+Random,7,727093.9800
+Random,8,792119.7000
+Random,9,840210.4800
+Random,10,875915.2800
+Random,11,902572.0500
+Random,12,922507.4900
+Random,13,937446.1000
+Random,14,948653.0200
+Random,15,957113.8600
+Random,16,963490.5700
+Random,17,968314.3800
+Random,18,971963.3300
+Random,19,974717.8500
+Random,20,976813.9200
+Degree-Based,0,100.0000
+Degree-Based,1,164.4400
+Degree-Based,2,370.1100
+Degree-Based,3,986.5100
+Degree-Based,4,2905.0700
+Degree-Based,5,8766.4300
+Degree-Based,6,25223.6500
+Degree-Based,7,63283.9100
+Degree-Based,8,128580.7800
+Degree-Based,9,210491.6500
+Degree-Based,10,291974.9600
+Degree-Based,11,363768.2200
+Degree-Based,12,423595.3500
+Degree-Based,13,472129.5600
+Degree-Based,14,511085.7200
+Degree-Based,15,542064.5400
+Degree-Based,16,566597.3100
+Degree-Based,17,585973.7900
+Degree-Based,18,601281.6200
+Degree-Based,19,613317.3100
+Degree-Based,20,622826.3300
+Risk-Based,0,100.0000
+Risk-Based,1,164.4400
+Risk-Based,2,370.1100
+Risk-Based,3,986.5200
+Risk-Based,4,2905.2400
+Risk-Based,5,8766.3800
+Risk-Based,6,25221.0900
+Risk-Based,7,63274.3600
+Risk-Based,8,128562.7600
+Risk-Based,9,210471.5600
+Risk-Based,10,291959.3900
+Risk-Based,11,363761.2200
+Risk-Based,12,423598.4900
+Risk-Based,13,472144.0100
+Risk-Based,14,511112.7200
+Risk-Based,15,542103.2600
+Risk-Based,16,566647.7700
+Risk-Based,17,586034.8500
+Risk-Based,18,601351.2900
+Risk-Based,19,613394.8800
+Risk-Based,20,622910.2800

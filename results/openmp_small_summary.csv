@@ -1,0 +1,5 @@
+Strategy,Budget,AverageInfected,InfectionPercent,PreventedInfections,ReductionPercent,Seconds
+No Quarantine,0,4038.7800,99.9946,0.0000,0.0000,0.166063
+Random,40,3998.9000,99.0072,39.8800,0.9874,0.138055
+Degree-Based,40,3922.1300,97.1065,116.6500,2.8882,0.167644
+Risk-Based,40,3922.1300,97.1065,116.6500,2.8882,0.176709

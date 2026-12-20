@@ -1,0 +1,85 @@
+Strategy,Step,AverageInfected
+No Quarantine,0,10.0000
+No Quarantine,1,144.0400
+No Quarantine,2,1252.4500
+No Quarantine,3,2662.1200
+No Quarantine,4,3389.9200
+No Quarantine,5,3714.7000
+No Quarantine,6,3865.1000
+No Quarantine,7,3947.2400
+No Quarantine,8,3993.5500
+No Quarantine,9,4016.3900
+No Quarantine,10,4027.0100
+No Quarantine,11,4032.2500
+No Quarantine,12,4035.0000
+No Quarantine,13,4036.5300
+No Quarantine,14,4037.3200
+No Quarantine,15,4037.7500
+No Quarantine,16,4038.1400
+No Quarantine,17,4038.3900
+No Quarantine,18,4038.5500
+No Quarantine,19,4038.6900
+No Quarantine,20,4038.7800
+Random,0,10.0000
+Random,1,141.5700
+Random,2,1226.1700
+Random,3,2617.9900
+Random,4,3348.0100
+Random,5,3674.1900
+Random,6,3824.1100
+Random,7,3906.4100
+Random,8,3952.7000
+Random,9,3975.7500
+Random,10,3986.6700
+Random,11,3992.0400
+Random,12,3994.9100
+Random,13,3996.5000
+Random,14,3997.3400
+Random,15,3997.8100
+Random,16,3998.2300
+Random,17,3998.5000
+Random,18,3998.6700
+Random,19,3998.8200
+Random,20,3998.9000
+Degree-Based,0,10.0000
+Degree-Based,1,124.3200
+Degree-Based,2,797.7300
+Degree-Based,3,1697.6500
+Degree-Based,4,2513.1300
+Degree-Based,5,3055.9400
+Degree-Based,6,3357.6100
+Degree-Based,7,3546.6100
+Degree-Based,8,3677.0400
+Degree-Based,9,3764.0800
+Degree-Based,10,3822.3700
+Degree-Based,11,3859.8600
+Degree-Based,12,3883.9900
+Degree-Based,13,3898.7500
+Degree-Based,14,3907.0400
+Degree-Based,15,3912.2100
+Degree-Based,16,3915.9000
+Degree-Based,17,3918.5800
+Degree-Based,18,3920.2600
+Degree-Based,19,3921.3200
+Degree-Based,20,3922.1300
+Risk-Based,0,10.0000
+Risk-Based,1,124.3200
+Risk-Based,2,797.7300
+Risk-Based,3,1697.6500
+Risk-Based,4,2513.1300
+Risk-Based,5,3055.9400
+Risk-Based,6,3357.6100
+Risk-Based,7,3546.6100
+Risk-Based,8,3677.0400
+Risk-Based,9,3764.0800
+Risk-Based,10,3822.3700
+Risk-Based,11,3859.8600
+Risk-Based,12,3883.9900
+Risk-Based,13,3898.7500
+Risk-Based,14,3907.0400
+Risk-Based,15,3912.2100
+Risk-Based,16,3915.9000
+Risk-Based,17,3918.5800
+Risk-Based,18,3920.2600
+Risk-Based,19,3921.3200
+Risk-Based,20,3922.1300

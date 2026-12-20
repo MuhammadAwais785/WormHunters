@@ -5,3 +5,4 @@ datasets/*
 !datasets/.gitkeep
 .ipynb_checkpoints/
 __pycache__/
+results/*_risk_counts.csv
